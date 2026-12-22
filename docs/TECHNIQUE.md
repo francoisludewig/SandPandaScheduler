@@ -1,7 +1,9 @@
 # SandPandaScheduler — annexe technique
 
+*[English version](TECHNICAL.md)*
+
 Ce document décrit le fonctionnement interne de SandPandaScheduler (branche `main`, version 1.2).
-Pour une présentation générale, voir le [README](../README.md).
+Pour une présentation générale, voir le [README](../README.fr.md).
 
 ## Principe
 
